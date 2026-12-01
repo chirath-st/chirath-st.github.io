@@ -3,7 +3,7 @@
    Design notes (from the Impeccable critique of v1):
    - one type scale, set from the serif: name, statement, part heads, index titles. No uppercase kickers, no
      numbered section labels, no stat row.
-   - one accent (burnt orange, --cobalt in tokens) used for links, the hover state and the italic half of each title.
+   - one accent (a clear blue, --cobalt in tokens) used for links, the hover state and the italic half of each title.
    - the work is a single index: meta column, title + before/after, picture. Hover moves the row, it doesn't animate in.
    - the only motion: rows fade up once as they enter (home-v2.js), off for reduced motion and "Turn off animation". */
 @import './tokens.css';

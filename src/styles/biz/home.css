@@ -73,7 +73,7 @@
 .also__row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 /* the whole card is the link (the title's link stretches over it), so the card lifts and "Read more" slides on hover */
 .also__i{position:relative;display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:start;padding:14px;border-radius:12px;background:var(--card);border:1px solid var(--rule-2);transition:border-color .25s,box-shadow .25s,transform .3s var(--ease-out)}
-.also__i:hover{border-color:var(--t2);box-shadow:0 18px 36px -24px rgba(22,20,15,.35);transform:translateY(-2px)}
+.also__i:hover{border-color:var(--t2);box-shadow:0 18px 36px -24px rgba(15,27,45,.35);transform:translateY(-2px)}
 .also__i:focus-within{border-color:var(--cobalt)}
 .also__b{display:flex;flex-direction:column;min-height:100%}
 .also__i h3{font:400 18px/1.2 var(--serif);margin-bottom:4px}

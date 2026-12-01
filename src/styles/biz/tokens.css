@@ -11,16 +11,17 @@
 @font-face{font-family:"Plex Fallback";src:local("Arial");size-adjust:101.4%;ascent-override:101%;descent-override:27.1%;line-gap-override:0%}
 
 :root{
-  /* redesign v2 (Dec 2026): warm paper, near-black ink, one burnt-orange accent. The variable names stay the same
-     (--cobalt is the accent, --navy the dark band) so every page picks the new palette up without a rewrite. */
-  --paper:#F5F3EC; --paper-2:#ECE9DF; --card:#FFFDF8;
-  --ink:#16140F; --ink-2:#34312A; --muted:#6A665C; --tone:#6A665C; --pending:#7D786D;
-  --rule:#D9D4C7; --rule-2:#E5E1D6;
-  --navy:#1B1A16; --on-navy:#F2EFE6;
-  --cobalt:#B4441F; --cobalt-deep:#8F3315; --on-cobalt-2:#D9D3C5;
-  --t1:#F6E3DA; --t2:#EDC3B1; --t3:#DE9478; --t4:#C96443;
+  /* redesign v2 (Dec 2026): cool paper, deep navy ink and bands, one clear blue accent. The variable names stay
+     the same (--cobalt is the accent, --navy the dark band) so every page picks the palette up without a rewrite.
+     Contrast on --paper: ink 16:1, muted 5.5:1, accent 6.2:1. */
+  --paper:#F5F7FA; --paper-2:#EAEEF4; --card:#FFFFFF;
+  --ink:#0F1B2D; --ink-2:#2B3A50; --muted:#586579; --tone:#586579; --pending:#616E82;
+  --rule:#D3DAE4; --rule-2:#E2E7EE;
+  --navy:#0B1F3A; --on-navy:#E8EEF7;
+  --cobalt:#1D4ED8; --cobalt-deep:#173EA8; --on-cobalt-2:#AEBBD1;
+  --t1:#E4EBFB; --t2:#BFD0F5; --t3:#8AA8EC; --t4:#4C74DF;
   --live:#17704A; --live-bg:#E3EFE6; --live-ink:#17603F; --live-on-band:#7BE0A8;
-  --accent-on-band:#E8916C;
+  --accent-on-band:#8DB2FF;
 
   /* the identity band colour */
   --band:var(--navy);
@@ -33,7 +34,7 @@
   --head-h:72px;
   --ease:cubic-bezier(.2,.7,.2,1);
   --ease-out:cubic-bezier(.22,.8,.24,1);
-  --shadow-card:0 24px 48px -32px rgb(22 20 15 / .18);
+  --shadow-card:0 24px 48px -32px rgb(15 27 45 / .18);
 }
 html.accent-blue{--band:var(--cobalt)}
 @media (max-width:640px){:root{--head-h:60px}}
