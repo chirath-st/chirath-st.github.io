@@ -1,4 +1,4 @@
-/* Main (light) edition: tokens.
+/* Main (light) edition: tokens (redesign v2).
    One blue for accents; the colour bands (hero panel, glance band, contact band) are deep navy by default
    and bright blue with html.accent-blue (footer switch or ?accent=blue). */
 
@@ -11,13 +11,16 @@
 @font-face{font-family:"Plex Fallback";src:local("Arial");size-adjust:101.4%;ascent-override:101%;descent-override:27.1%;line-gap-override:0%}
 
 :root{
-  --paper:#F8F7F3; --paper-2:#F1EFE9; --card:#FFFFFF;
-  --ink:#0E1726; --ink-2:#2E3747; --muted:#5F6878; --tone:#636B78; --pending:#7A818D;
-  --rule:#DAD7CE; --rule-2:#E7E5DE;
-  --navy:#0F2147; --on-navy:#EEF1F8;
-  --cobalt:#2346D8; --cobalt-deep:#1A35A8; --on-cobalt-2:#DDE4FB;
-  --t1:#E8EDFC; --t2:#C9D4F6; --t3:#93ACEE; --t4:#5F82E6;
-  --live:#17704A; --live-bg:#E5F2EB; --live-ink:#17603F; --live-on-band:#7BE0A8;
+  /* redesign v2 (Dec 2026): warm paper, near-black ink, one burnt-orange accent. The variable names stay the same
+     (--cobalt is the accent, --navy the dark band) so every page picks the new palette up without a rewrite. */
+  --paper:#F5F3EC; --paper-2:#ECE9DF; --card:#FFFDF8;
+  --ink:#16140F; --ink-2:#34312A; --muted:#6A665C; --tone:#6A665C; --pending:#7D786D;
+  --rule:#D9D4C7; --rule-2:#E5E1D6;
+  --navy:#1B1A16; --on-navy:#F2EFE6;
+  --cobalt:#B4441F; --cobalt-deep:#8F3315; --on-cobalt-2:#D9D3C5;
+  --t1:#F6E3DA; --t2:#EDC3B1; --t3:#DE9478; --t4:#C96443;
+  --live:#17704A; --live-bg:#E3EFE6; --live-ink:#17603F; --live-on-band:#7BE0A8;
+  --accent-on-band:#E8916C;
 
   /* the identity band colour */
   --band:var(--navy);
@@ -30,7 +33,7 @@
   --head-h:72px;
   --ease:cubic-bezier(.2,.7,.2,1);
   --ease-out:cubic-bezier(.22,.8,.24,1);
-  --shadow-card:0 24px 48px -32px rgb(14 23 38 / .18);
+  --shadow-card:0 24px 48px -32px rgb(22 20 15 / .18);
 }
 html.accent-blue{--band:var(--cobalt)}
 @media (max-width:640px){:root{--head-h:60px}}

@@ -149,7 +149,7 @@
 .sc-win__rows .sc-r{height:46px}
 .sc-win__foot{display:flex;justify-content:flex-start;padding:12px 14px;border-top:1px solid var(--rule-2)}
 .sc-btn{position:relative;display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:7px;background:var(--ink);color:#fff;font:500 13.5px/1 var(--sans)}
-.sc-pop{position:absolute;right:0;top:92px;z-index:2;width:36%;padding:14px 16px 16px;border:1px solid var(--t2);border-radius:8px;background:linear-gradient(#fff,#fbfcff);box-shadow:0 22px 40px -22px rgba(15,33,71,.55)}
+.sc-pop{position:absolute;right:0;top:92px;z-index:2;width:36%;padding:14px 16px 16px;border:1px solid var(--t2);border-radius:8px;background:linear-gradient(#fff,#FFFDF8);box-shadow:0 22px 40px -22px rgba(15,33,71,.55)}
 .sc-pop__h{font:500 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--cobalt);margin-bottom:8px}
 .sc-pop__to{font-size:13.5px;color:var(--muted);margin-bottom:10px}
 .sc-line{display:block;height:7px;border-radius:4px;background:var(--rule-2);margin-top:7px}
@@ -186,7 +186,7 @@
 .sc-av--auto{background:var(--cobalt)}
 .sc-chat .k-msg__who .k-dia{width:8px;height:8px;margin-left:2px}
 .sc-draft{max-width:100%}
-.sc-draft .k-msg__bubble{padding:14px 16px;border:1px solid var(--t2);border-radius:4px 10px 10px 10px;background:linear-gradient(#fff,#fbfcff);box-shadow:0 16px 30px -22px rgba(15,33,71,.5);font-size:15.5px}
+.sc-draft .k-msg__bubble{padding:14px 16px;border:1px solid var(--t2);border-radius:4px 10px 10px 10px;background:linear-gradient(#fff,#FFFDF8);box-shadow:0 16px 30px -22px rgba(15,33,71,.5);font-size:15.5px}
 .sc-chat mark{padding:0 3px;border-radius:3px;background:var(--t1);color:var(--cobalt-deep)}
 .sc-chat .k-chat__replay svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .sc-demo .k-chat__replay{top:-2px}
