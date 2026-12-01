@@ -62,7 +62,7 @@ html.cb-book .cb-tabs{display:none}
 .ba__p small{display:block;margin-bottom:4px;font:500 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
 .ba__b{background:rgba(255,255,255,.5);color:var(--ink-2)}
 .ba__b small{color:var(--muted)}
-.ba__a{background:#fff;color:var(--ink);box-shadow:0 1px 0 rgba(14,23,38,.04)}
+.ba__a{background:#fff;color:var(--ink);box-shadow:0 1px 0 rgba(15,27,45,.04)}
 .ba__a small{color:var(--deep)}
 .ba__arr{align-self:center;justify-self:center;color:var(--deep);font-size:17px}
 .cb-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
@@ -74,7 +74,7 @@ html.cb-book .cb-tabs{display:none}
 .read:hover span{transform:translateX(4px)}
 
 /* ---- mini pictures (the finished picture is the default: JS off and reduced motion see it) ---- */
-.mx{position:relative;z-index:1;background:#fff;border-radius:14px;padding:16px 18px 11px;box-shadow:0 22px 40px -26px rgba(14,23,38,.42),0 1px 2px rgba(14,23,38,.07)}
+.mx{position:relative;z-index:1;background:#fff;border-radius:14px;padding:16px 18px 11px;box-shadow:0 22px 40px -26px rgba(15,27,45,.42),0 1px 2px rgba(15,27,45,.07)}
 .mx-cap{margin-top:9px;font-size:12px;line-height:1.3;color:var(--muted)}
 .ok{display:inline-grid;place-items:center;flex:none;width:18px;height:18px;border-radius:50%;background:var(--live);color:#fff}
 .ok svg{width:11px;height:11px}
@@ -86,7 +86,7 @@ html.cb-book .cb-tabs{display:none}
 .fz__t i{position:absolute;left:0;top:0;bottom:0;width:var(--w);border-radius:3px;background:var(--pale);transform-origin:left}
 .fz:nth-child(2) .fz__t i{background:color-mix(in srgb, var(--pale) 55%, var(--mid))}
 .fz:nth-child(3) .fz__t i{background:var(--mid)}
-.fz--person{background:#fff;box-shadow:0 10px 22px -12px rgba(14,23,38,.45),0 0 0 1px var(--pale);transform:translateY(-1px)}
+.fz--person{background:#fff;box-shadow:0 10px 22px -12px rgba(15,27,45,.45),0 0 0 1px var(--pale);transform:translateY(-1px)}
 .fz--person .fz__l{color:var(--ink);font-weight:500}
 .fz--person .fz__t i{background:var(--deep)}
 .fz--person .ok{position:absolute;top:50%;left:calc(var(--w) + 8px);margin-top:-9px}
@@ -106,14 +106,14 @@ html.cb-book .cb-tabs{display:none}
 .rt-w circle{fill:var(--deep);opacity:0;stroke:#fff;stroke-width:1.5}
 html:not(.js) .rt-w circle{display:none} /* the questions only travel with JS */
 .rt-lanes span{display:flex;align-items:center;justify-content:space-between;gap:8px;height:36px;padding:0 10px 0 12px;border-radius:8px;background:var(--tint);font-size:12.5px;line-height:1.15;color:var(--ink);transition:box-shadow .3s}
-.rt-lanes .rt-person{background:#fff;font-weight:500;box-shadow:0 10px 22px -12px rgba(14,23,38,.45),0 0 0 1px var(--pale)}
+.rt-lanes .rt-person{background:#fff;font-weight:500;box-shadow:0 10px 22px -12px rgba(15,27,45,.45),0 0 0 1px var(--pale)}
 .rt-lanes span.is-hit{box-shadow:0 0 0 2px var(--mid)}
-.rt-lanes .rt-person.is-hit{box-shadow:0 10px 22px -12px rgba(14,23,38,.45),0 0 0 2px var(--mid)}
+.rt-lanes .rt-person.is-hit{box-shadow:0 10px 22px -12px rgba(15,27,45,.45),0 0 0 2px var(--mid)}
 /* 03 sort */
 .mx-sort{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;height:132px}
 .st-b{display:flex;flex-direction:column;gap:6px;padding:9px 10px 10px;border-radius:10px;border:1px dashed var(--rule);background:var(--paper)}
 .st-b p{display:flex;justify-content:space-between;gap:6px;min-height:32px;font:500 12px/1.3 var(--sans);color:var(--ink-2)}
-.st-b--yes{border:0;background:#fff;box-shadow:0 10px 22px -12px rgba(14,23,38,.45),0 0 0 1px var(--pale)}
+.st-b--yes{border:0;background:#fff;box-shadow:0 10px 22px -12px rgba(15,27,45,.45),0 0 0 1px var(--pale)}
 .st-b--yes p{color:var(--ink)}
 .st-b--yes .ok{background:var(--deep)} /* green only means live or a person decides */
 .st-c{position:relative;height:24px;border-radius:5px;border:1px solid var(--rule);background:#fff}
@@ -210,9 +210,9 @@ html:not(.js) .rt-w circle{display:none} /* the questions only travel with JS */
   .cb-title,.cb-result{flex:1 1 100%}
   .cb-num{display:none}
   .cb-panel .mx{display:none}
-  .ba{margin:0 18px;grid-template-columns:1fr;gap:0;border-top:1px solid rgba(14,23,38,.12)}
+  .ba{margin:0 18px;grid-template-columns:1fr;gap:0;border-top:1px solid rgba(15,27,45,.12)}
   .ba__arr{display:none}
-  .ba__p{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 0;border-radius:0;background:none;box-shadow:none;border-bottom:1px solid rgba(14,23,38,.12)}
+  .ba__p{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 0;border-radius:0;background:none;box-shadow:none;border-bottom:1px solid rgba(15,27,45,.12)}
   .ba__p small{margin:0}
   .cb-foot{margin:14px 18px 20px;gap:14px}
 }

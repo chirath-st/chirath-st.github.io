@@ -35,7 +35,7 @@
 .k-hs__list li.is-on{background:var(--t1)}
 .k-hs__list li.is-on::before{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
 .k-hs__list b{color:var(--ink);font-weight:500}
-.k-hs__bubble{position:absolute;left:0;top:0;z-index:6;width:max-content;max-width:280px;padding:11px 14px;background:var(--ink);color:#EEF1F8;border-radius:8px;font-size:14px;line-height:1.45;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .15s,visibility 0s .15s;box-shadow:0 18px 36px -18px rgba(14,23,38,.6)}
+.k-hs__bubble{position:absolute;left:0;top:0;z-index:6;width:max-content;max-width:280px;padding:11px 14px;background:var(--ink);color:var(--on-navy);border-radius:8px;font-size:14px;line-height:1.45;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .15s,visibility 0s .15s;box-shadow:0 18px 36px -18px rgba(15,27,45,.6)}
 .k-hs__bubble b{color:#fff;font-weight:500}
 .k-hs__bubble.is-on{opacity:1;visibility:visible;transition:opacity .15s}
 @media (max-width:640px){.k-hs__list{grid-template-columns:1fr}}

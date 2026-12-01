@@ -1,0 +1,32 @@
+/* /projects/night-out/ (redesign v2). Same palette and type as the new home page. */
+@import '../home-v2.css';
+
+.no{padding-block:clamp(32px,5vw,72px) clamp(64px,8vw,120px)}
+.no .wrap{max-width:960px}
+.no-back{display:inline-block;font:500 15px/1 var(--sans);color:var(--cobalt);text-decoration:none;margin-bottom:clamp(28px,4vw,56px)}
+.no-head{padding-bottom:clamp(32px,4vw,56px);border-bottom:1px solid var(--ink)}
+.no-meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--ink-2);margin-bottom:22px}
+.no-head h1{font:400 clamp(38px,5.2vw,72px)/1.04 var(--serif);letter-spacing:-.024em;max-width:18ch;text-wrap:balance}
+.no-head h1 em{font-style:italic;color:var(--cobalt)}
+.no-lead{margin-top:24px;font-size:clamp(18px,1.4vw,20px);line-height:1.6;color:var(--ink-2);max-width:60ch}
+.no-sec{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,2.6fr);gap:20px clamp(24px,4vw,64px);padding-block:clamp(36px,4vw,56px);border-bottom:1px solid var(--rule)}
+.no-sec h2{font:400 clamp(24px,2.2vw,30px)/1.15 var(--serif);letter-spacing:-.012em}
+.no-list,.no-dl,.no-p,.no-pic{grid-column:2}
+.no-list li{padding-block:10px;font-size:17px;line-height:1.55;color:var(--ink-2);border-bottom:1px solid var(--rule-2)}
+.no-list li:last-child{border-bottom:0}
+.no-list b{font-weight:500;color:var(--ink)}
+.no-dl{display:grid;gap:18px}
+.no-dl dt{font:400 20px/1.25 var(--serif);color:var(--ink)}
+.no-dl dd{margin:4px 0 0;font-size:17px;line-height:1.55;color:var(--ink-2)}
+.no-p{font-size:17px;line-height:1.6;color:var(--ink-2);max-width:62ch}
+.no-pic{margin-top:12px;padding:24px;border-radius:6px;background:var(--navy);color:var(--on-navy)}
+.no-lines{display:grid;gap:14px}
+.no-lines .ln{grid-template-columns:60px 1fr 70px;font-size:14px}
+.no-lines small{color:var(--on-cobalt-2);text-align:right}
+.no-pic figcaption{margin-top:16px;font-size:13px;color:var(--on-cobalt-2)}
+.no-next{display:flex;justify-content:space-between;gap:20px;padding-top:36px;font:500 15px/1 var(--sans)}
+.no-next a{color:var(--cobalt);text-decoration:none}
+@media (max-width:760px){
+  .no-sec{grid-template-columns:1fr}
+  .no-list,.no-dl,.no-p,.no-pic{grid-column:auto}
+}

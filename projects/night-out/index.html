@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Night Out · How long is the line tonight? · Chirath Soithong</title>
+  <meta name="description" content="Night Out, my own project since October 2026: a nightlife app for web and iPhone that shows estimated bar lines, deals and events around New Brunswick, NJ." />
+  <!--@include:biz-head-->
+  <link rel="stylesheet" href="/src/styles/biz/projects/night-out.css" />
+  <script type="module" src="/src/biz/home-v2.js"></script>
+</head>
+<body>
+<!--@include:biz-header-sub-->
+
+<!-- /projects/night-out/ (redesign v2). Every fact here comes from the Night Out repository (Oct–Nov 2026).
+     The picture of lines is sample data and says so. No bar names, no logos, no user numbers. -->
+<main id="main" class="no">
+  <div class="wrap">
+    <a class="no-back" href="/#cases">← All work</a>
+
+    <header class="no-head">
+      <p class="no-meta"><span>Own project</span><span>Since October 2026</span><span class="st st--live">Internal TestFlight builds</span></p>
+      <h1>Night Out: <em>how long is the line tonight?</em></h1>
+      <p class="no-lead">A phone-first app for going out around New Brunswick, NJ. It estimates the line at each bar, the night's deals and events, and lets people report the line themselves.</p>
+    </header>
+
+    <section class="no-sec" aria-labelledby="what-t">
+      <h2 id="what-t">What it does</h2>
+      <ul class="no-list">
+        <li><b>Line estimates:</b> roughly how many people are in line at each bar, so you can pick where to go before you walk there.</li>
+        <li><b>Deals and events:</b> what's on tonight, in one list.</li>
+        <li><b>Line reports:</b> a Scan screen for reporting the line you're standing in.</li>
+        <li><b>Points:</b> a points system inside the app.</li>
+        <li><b>Business view:</b> a separate view for venue staff.</li>
+      </ul>
+      <figure class="no-pic" aria-labelledby="pic-t">
+        <p class="sr">Sample picture: four bars, each with a bar showing roughly how many people are in line. The data is made up.</p>
+        <div class="no-lines" aria-hidden="true">
+          <span class="ln"><b>Bar A</b><i style="--w:82%"></i><small>~40 people</small></span>
+          <span class="ln"><b>Bar B</b><i style="--w:48%"></i><small>~15 people</small></span>
+          <span class="ln"><b>Bar C</b><i style="--w:22%"></i><small>~5 people</small></span>
+          <span class="ln"><b>Bar D</b><i style="--w:64%"></i><small>~25 people</small></span>
+        </div>
+        <figcaption id="pic-t">Sample data. No real bar or line is shown.</figcaption>
+      </figure>
+    </section>
+
+    <section class="no-sec" aria-labelledby="built-t">
+      <h2 id="built-t">How it's built</h2>
+      <dl class="no-dl">
+        <div><dt>One codebase, two apps</dt><dd>The same JavaScript source builds the web app and the iPhone app, with Capacitor.</dd></div>
+        <div><dt>Backend</dt><dd>Supabase, with separate staging and production projects.</dd></div>
+        <div><dt>Checks</dt><dd>Fast automated checks run on every change in GitHub Actions.</dd></div>
+        <div><dt>Where it stands</dt><dd>Internal TestFlight builds for iPhone went up on October 30, 2026. It isn't in the App Store yet.</dd></div>
+      </dl>
+    </section>
+
+    <section class="no-sec" aria-labelledby="not-t">
+      <h2 id="not-t">What it deliberately doesn't do</h2>
+      <p class="no-p">No real payments, no ID scans, no alcohol sales and no tracking: location stays on the phone. The public demo runs on simulated data, and no bar is affiliated with it.</p>
+    </section>
+
+    <nav class="no-next" aria-label="More work">
+      <a href="/#cases">← All work</a>
+      <a href="/#experience">Experience →</a>
+    </nav>
+  </div>
+</main>
+
+<div class="band on-band band-grid foot-band foot-band--sub">
+  <div class="wrap">
+<!--@include:biz-footer-->
+  </div>
+</div>
+</body>
+</html>

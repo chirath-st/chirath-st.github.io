@@ -179,6 +179,7 @@ export default defineConfig({
         projectMorningBriefing: page('projects/morning-briefing/index.html'),
         projectDailyPlanner: page('projects/daily-planner/index.html'),
         projectResearchReport: page('projects/research-report/index.html'),
+        projectNightOut: page('projects/night-out/index.html'),
         tech: page('tech/index.html'),
         techCommercialReview: page('tech/work/commercial-review/index.html'),
         techSlackSupportDesk: page('tech/work/slack-support-desk/index.html'),
